@@ -1,0 +1,31 @@
+{
+    "tables": "planar",
+    "dataset": "data/heat_T8/dataset",
+    "out_dir": "results/heat_T8",
+    "frame_stride": 1,
+    "methods": {
+        "learned": {
+            "checkpoint": "trained_models/heat_T8/checkpoints/best.pth"
+        },
+        "tv": {
+            "lam": 0.00141,
+            "factors": [
+                0.5,
+                0.7071,
+                1.0,
+                1.4142,
+                2.0
+            ]
+        },
+        "tik1": {
+            "lam": 0.00595,
+            "factors": [
+                0.25,
+                0.5,
+                1.0,
+                2.0,
+                4.0
+            ]
+        }
+    }
+}

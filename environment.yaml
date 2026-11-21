@@ -1,0 +1,24 @@
+name: learned_ECGI
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pytorch=2.4
+  - pytorch-cuda=12.4
+  - numpy
+  - scipy
+  - matplotlib
+  - tensorboard
+  - pyvista
+  - vtk
+  - pyamg
+  - pip
+  - pip:
+      - gmsh
+      - tetgen
+      - triangle
+      - potpourri3d
+      - fim-python

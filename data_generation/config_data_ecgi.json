@@ -1,0 +1,31 @@
+{
+    "n_geometries": 100,
+    "pacing_sites": ["LV", "RV", "APEX", "RVOT"],
+    "coarse_resolution": 2.0,
+    "out_dir": "data/ecgi",
+    "snr_db": 20.0,
+    "noise_seed": 42,
+    "split_seed": 0,
+    "simulation": {
+        "sigma_il": 0.174,
+        "sigma_it": 0.0193,
+        "sigma_el": 0.625,
+        "sigma_et": 0.236,
+        "sigma_torso": 0.22,
+        "sigma_blood": 0.7,
+        "cv_fiber": 0.6,
+        "cv_cross": 0.4,
+        "v_rest": -85.0,
+        "v_peak": 40.0,
+        "upstroke_tau": 4.0,
+        "t_end": 320.0,
+        "dt": 2.0,
+        "rtol": 1e-10
+    },
+    "electrodes": {
+        "n_rows": 12,
+        "n_cols": 16,
+        "margin_below": 60.0,
+        "margin_above": 60.0
+    }
+}
