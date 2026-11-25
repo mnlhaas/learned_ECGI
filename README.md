@@ -8,7 +8,7 @@ The main application is **Electrocardiographic Imaging (ECGI)**, the reconstruct
   <img src="figures/ecgi_problem.png" width="90%" alt="ECGI forward and inverse problem">
 </p>
 
-*ECGI forward and inverse problem. The epicardial potential $u$ on the heart surface $\Gamma_H$ determines the torso potential $v=\mathcal{S}u$, from which the body-surface measurements $\mathbf{z}=\mathcal{A}u$ are obtained. The reconstruction minimizes the data fidelity $\frac12\|\mathcal{A}u-\mathbf{z}^\eta\|_2^2$ plus the learned regularizer $\lambda\mathcal{R}_\theta(u)$.*
+*ECGI forward and inverse problem.*
 
 ## Installation
 
@@ -37,7 +37,7 @@ python data_generation/gen_data_pat.py --view half              # and --view qua
   <img src="figures/bilevel_learning.png" width="90%" alt="Bilevel learning of the regularizer">
 </p>
 
-*Bilevel learning of the regularizer. The inner problem reconstructs the unknown, the outer problem compares it with the ground truth, and implicit differentiation provides the gradients for updating the parameters $\theta$.*
+*Bilevel learning of the regularizer.*
 
 ```bash
 python train.py --device cuda:0 --config training/config_train_ecgi.json
