@@ -1,6 +1,6 @@
 # LEARNED SPATIAL PRIORS ON UNSTRUCTURED MESHES
 
-Implementation of **Learning Spatial Priors on Unstructured Meshes for Electrocardiographic Imaging and Beyond** (Haas et al., 2026). The learned variational regularizer combines geodesic steerable filters on curved surfaces with weakly convex potential functions. It is discretized with finite elements, so the same regularizer applies to every mesh, and its parameters are learned by bilevel optimization with implicit differentiation.
+Implementation of **Learning Spatial Priors on Unstructured Meshes for Electrocardiographic Imaging and Beyond** ([Haas et al., 2026](https://arxiv.org/abs/2612.13394)). The learned variational regularizer combines geodesic steerable filters on curved surfaces with weakly convex potential functions. It is discretized with finite elements, so the same regularizer applies to every mesh, and its parameters are learned by bilevel optimization with implicit differentiation.
 
 The main application is **Electrocardiographic Imaging (ECGI)**, the reconstruction of the epicardial potential from body-surface measurements, on 100 different heart-torso geometries. The backward heat equation and limited-view photoacoustic tomography (PAT) show that the approach is not specific to ECGI.
 
